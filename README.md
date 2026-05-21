@@ -1,6 +1,7 @@
 # Flight Metadata Lookup
 
 Streamlit app skeleton that fetches a flight number from AeroDataBox and normalizes the response into a simple flight metadata view.
+The UI supports English, French, and Arabic.
 
 ## Setup
 
@@ -28,3 +29,4 @@ streamlit run app.py
 - AeroDataBox uses RapidAPI headers.
 - The normalization layer is the only place that should know provider-specific response shapes.
 - The app currently uses only AeroDataBox, as requested.
+- The page language can be switched from the sidebar.
